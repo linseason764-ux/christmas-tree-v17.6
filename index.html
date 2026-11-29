@@ -508,11 +508,11 @@ window.addEventListener('keydown', (e) => {
             switch (CAM_STATE) {
                 case 'live': return STATE.hand.detected ? ' · Gesture active' : ' · Waiting for gesture (20-30cm)';
                 case 'requesting': return ' · Camera connecting...';
-                case 'denied': return ' · Camera permission denied: tap 'Retry'';
-                case 'busy': return ' · Camera used by another page: close it, then tap 'Retry'';
+                case 'denied': return ' · Camera permission denied: tap Retry';
+                case 'busy': return ' · Camera used by another page: close it, then tap Retry';
                 case 'no-device': return ' · No camera found';
-                case 'ended': return ' · Camera disconnected: tap 'Retry'';
-                case 'error': return ' · Camera error: tap 'Retry'';
+                case 'ended': return ' · Camera disconnected: tap Retry';
+                case 'error': return ' · Camera error: tap Retry';
                 default: return '';
             }
         }
